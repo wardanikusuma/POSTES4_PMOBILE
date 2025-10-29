@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">pert4</string>
+    <string-array name="status_array">
+        <item>Menikah</item>
+        <item>Belum Menikah</item>
+        <item>Bercerai</item>
+    </string-array>
+</resources>
